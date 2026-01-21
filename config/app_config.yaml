@@ -1,0 +1,23 @@
+# Application Configuration
+camera:
+  device_id: 0
+  resolution:
+    width: 1280
+    height: 720
+  fps: 30
+
+detection:
+  smoothing_window: 5  
+  min_confidence: 0.6
+  gesture_hold_time: 0.5  
+
+speech:
+  engine: pyttsx3  
+  rate: 150  # Words per minute
+  volume: 1.0
+  voice: default
+
+display:
+  show_confidence: true
+  show_fps: true
+  bbox_thickness: 2

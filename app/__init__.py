@@ -1,0 +1,3 @@
+"""
+SignVoice AI - Application Module
+"""
